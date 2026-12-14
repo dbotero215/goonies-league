@@ -1,4 +1,4 @@
-const LAST_SYNCED = "December 12, 2026 at 9:09 PM PT";
+const LAST_SYNCED = "December 13, 2026 at 8:20 PM PT";
 
 const DUE_MILESTONES = ["2026-08-31","2026-09-07","2026-09-21","2026-10-05","2026-10-19","2026-11-02","2027-01-10"];
 
